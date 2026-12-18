@@ -283,7 +283,7 @@ body{--safe:env(safe-area-inset-top,0px);padding-top:var(--safe);padding-bottom:
 main{height:calc(100dvh - var(--nav) - var(--safe) - env(safe-area-inset-bottom,0px))}
 body{height:100dvh}
 button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-#update,#install{background:var(--accent);border-radius:24px;color:#111;padding:9px 13px;font-size:13px}
+#update,#install{display:block;background:var(--accent);border-radius:24px;color:#111;padding:9px 13px;font-size:13px}
 #update[hidden],#install[hidden],body:has(dialog[open]) #update,body:has(dialog[open]) #install{display:none}
 #palette{max-width:calc(100vw - 32px);right:16px}
 #palette .check{display:block;color:white;padding:10px 0 0;border-radius:0;font-size:14px}
@@ -355,5 +355,6 @@ document.querySelector('.color').addEventListener('click',()=>{
  palette.append(btn)
 })
 </script>
+
 </html>
 
