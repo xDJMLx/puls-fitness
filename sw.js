@@ -1,5 +1,5 @@
-const NAME='puls-c0d18490b38716d1'
-const files=['./','./index.html','./manifest.webmanifest','./icon192.png','./icon512.png','./apple.png','./dumbbell.png']
+const NAME='puls-c2aec157a4a79796'
+const files=['./','./index.html','./manifest.webmanifest','./icon192.png','./icon512.png','./apple.png','./scenes.png']
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(NAME)
  await cache.addAll(files.map(path=>new Request(path,{cache:'reload'})))
