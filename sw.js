@@ -1,4 +1,4 @@
-const NAME='puls-c2aec157a4a79796'
+const NAME='puls-2ffde0d0d0467126'
 const files=['./','./index.html','./manifest.webmanifest','./icon192.png','./icon512.png','./apple.png','./scenes.png']
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(NAME)
